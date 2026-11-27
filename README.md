@@ -1,4 +1,4 @@
-# retail-store-sales-ssmssql-analysis
+# retail-store-sales-ssms-sql-analysis
 
 ## Project Overview
 End-to-end relational Database analysis of a retail store dataset using **Microsoft SQL Server Management Studio (SSMS)**.The Project explores Customers Loyalty program Performance, Regional sales Trends, and Product Category Revenue Across 3 relationsl tables
@@ -60,4 +60,4 @@ The Database is Structured into three normalize tables with Primary Key And Fore
 
 * 'Retail_sales_analysis.sql' - Complete ,commented ssms Script Containing all 20 Queries.
 
-* 'README.md'-Project Documentation, Schema overview, Key Findings [Databse ERD](erd_Diagram.png)
+* 'README.md'-Project Documentation, Schema overview, Key Findings
