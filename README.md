@@ -60,4 +60,4 @@ The Database is Structured into three normalize tables with Primary Key And Fore
 
 * 'Retail_sales_analysis.sql' - Complete ,commented ssms Script Containing all 20 Queries.
 
-* 'README.md'-Project Documentation, Schema overview, Key Findings [Databse ERD](diagram.png)
+* 'README.md'-Project Documentation, Schema overview, Key Findings [Databse ERD](erd_diagram.png)
