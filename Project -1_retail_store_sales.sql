@@ -78,7 +78,7 @@ order by Total_Revenue Desc;
 select p.product_id ,p.product_name , sum(o.Quantity)as Total_Quantity From products p
 inner join orders o on o.product_id=p.product_id
 group by p.product_id,p.product_name
-order by Total_Quantity;
+order by Total_Quantity DESC;
 
 ----10. Which Top 5 Cities generate the Highest Total Revenue?
 
